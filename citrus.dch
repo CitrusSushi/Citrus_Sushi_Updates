@@ -1,0 +1,120 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+&"_translation_id": "",
+&"color": Color(1, 0.585938, 0, 1),
+&"custom_info": {
+"sound_mood_default": "",
+"sound_moods": {},
+"style": "default"
+},
+&"default_portrait": "normal",
+&"description": "",
+&"display_name": "Citrus Sushi",
+&"mirror": false,
+&"nicknames": [""],
+&"offset": Vector2(0, 0),
+&"portraits": {
+"I tried": {
+"export_overrides": {
+"image": "\"res://humu (without star).png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1.0,
+"scene": ""
+},
+"cry": {
+"export_overrides": {
+"image": "\"res://CITRUS_Emote_01_FINAL_300PX.png\""
+},
+"mirror": false,
+"offset": Vector2(0, -200),
+"scale": 0.6,
+"scene": ""
+},
+"glasses": {
+"export_overrides": {
+"image": "\"res://CitrusGlasses.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1.0,
+"scene": ""
+},
+"happy": {
+"export_overrides": {
+"image": "\"res://citrussushi_open_mouth.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1.0,
+"scene": ""
+},
+"huh": {
+"export_overrides": {
+"image": "\"res://CITRUS_Emote_03_FINAL_300PX.png\""
+},
+"mirror": false,
+"offset": Vector2(0, -200),
+"scale": 0.6,
+"scene": ""
+},
+"lmaocry": {
+"export_overrides": {
+"image": "\"res://CitrusLMAOCRY.png\""
+},
+"mirror": false,
+"offset": Vector2(0, -200),
+"scale": 0.7,
+"scene": ""
+},
+"normal": {
+"export_overrides": {
+"image": "\"res://citrussushi_closed_mouth.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1.0,
+"scene": ""
+},
+"sigma": {
+"export_overrides": {
+"image": "\"res://citrusSigma.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"speaking": {
+"export_overrides": {
+"image": "\"res://Talking-notanimated.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1.0,
+"scene": ""
+},
+"spirit driver": {
+"export_overrides": {
+"image": "\"res://citrus_normal.png\""
+},
+"ignore_char_scale": false,
+"mirror": false,
+"offset": Vector2(300, 300),
+"scale": 1.5,
+"scene": ""
+},
+"umm": {
+"export_overrides": {
+"image": "\"res://confused (without decorations).png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1.0,
+"scene": ""
+}
+},
+&"scale": 1.0
+}

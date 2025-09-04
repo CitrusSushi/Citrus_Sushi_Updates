@@ -1,0 +1,50 @@
+[background arg="res://Restaurant Day.jpg" fade="0.0"]
+join citrus (happy) center
+citrus: WHATS UP BITCHESSSS
+citrus (normal): No but actually, hi everyone. Hope you've all been well.
+citrus (lmaocry): Sorry it took me so long to come back to life. It's been a hectic these past couple of months.
+citrus (normal): Firstly, I just want to announce my return stream! I'll be having my 100th episode soon!
+citrus (huh): What? Already?
+citrus (normal): Yep that's right!
+citrus (happy): Can you believe it? Wow! 100 episodes! Can't wait to catch up with you all soon!
+citrus (normal): This stream will be playing catch up of the subathon rewards!
+citrus: I will be doing the rewards as promised, and be having a couple of giveaways. One of which will be the super belated giving of spare Spirit Driver Codes that I have sitting and collecting dust in my metaphorical hard drive.
+citrus (happy): Be sure to be on the look out for that!
+citrus (normal): But I'm sure you've got some other questions for me though, go on, ask away!
+label whats up?
+- What's up doc?
+	citrus: Not much, how about you?
+	set {whats up doc} = true
+	jump whatsupbitches/whats up?
+- Where have you been???
+	citrus (cry): I've been busy! I'm sorry! Life has been really hectic lately, and I've been working a lot lately, so sorry for disappearing so suddenly after the subathon everyone!
+	citrus (happy): But I have more time now! I promise! (right after this game jam is done)
+	set {where have you been} = true
+	jump whatsupbitches/whats up?
+- What have you been cooking?
+	citrus (glasses): Well, since you asked...
+	citrus: I've been planning some merch for quite a while now!
+	citrus: Maybe some shirts? Keychains? Albums? A gacha thing?? Potentially a booth at a con near you?! The possibilities are endless!
+	citrus (happy): I'll be sending out a interest form soon!
+	set {what are you cooking} = true
+	jump whatsupbitches/whats up?
+- WHY DID YOU MAKE THIS AND NOT A REGULAR ANNOUCEMENT???
+	citrus (Umm): I want practice with Godot okay? Don't judge me!
+	citrus: Like, for example!
+	[background arg="res://officebackdrop.jpg" fade="0.0"]
+	citrus (normal): I can make myself look like I'm in the office!
+	[background arg="res://Restaurant Day.jpg" fade="0.0"]
+	citrus (happy): Now its back to the restaurant!
+	[background arg="res://Restaurant Night with lights on.png" fade="0.0"]
+	citrus (happy): Now its the restaurant at night!
+	citrus (spirit driver): Now its the restaurant at night using my Spirit Driver portrait!
+	citrus (sigma): Now its me using the sigma!
+	[background arg="res://officebackdrop.jpg" fade="0.0"]
+	citrus (happy): Cool, right?
+	citrus (I tried): Point is, I'm getting good practice with this dialogue addon and Godot, now that I'm using for the current game jam!
+	set {why in godot} = true
+	jump whatsupbitches/whats up?
+- No questions! | [if {whats up doc} and {where have you been} and {what are you cooking} and {why in godot} == true] [else="hide"]
+	[wait_input hide_text="false"]
+	citrus (huh): You didn't just click this because you just skipped all my explanations right? RIGHT?
+	citrus (happy): Anyways, thanks for listening to my updates! I hope to see you all again soon! Take care, and make sure to do self care!

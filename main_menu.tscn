@@ -1,0 +1,44 @@
+[gd_scene load_steps=5 format=3 uid="uid://efbwjukik5wd"]
+
+[ext_resource type="Texture2D" uid="uid://dsjusb8jivo30" path="res://Citrus Sushi Logo-01.png" id="1_7vrkn"]
+[ext_resource type="Script" uid="uid://p11cf4ol73ja" path="res://quit.gd" id="1_fu7sn"]
+[ext_resource type="Texture2D" uid="uid://j5dny1m5h2oo" path="res://Restaurant Night with lights on.png" id="2_fu7sn"]
+[ext_resource type="Script" uid="uid://c5ensq5y3l1e3" path="res://start.gd" id="3_jix8l"]
+
+[node name="Main Menu" type="Node2D"]
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("2_fu7sn")
+expand_mode = 1
+
+[node name="Logo" type="TextureRect" parent="."]
+offset_left = 336.0
+offset_top = 40.0
+offset_right = 969.0
+offset_bottom = 400.0
+scale = Vector2(0.778981, 0.778981)
+texture = ExtResource("1_7vrkn")
+expand_mode = 1
+
+[node name="Start" type="Button" parent="."]
+offset_left = 376.0
+offset_top = 504.0
+offset_right = 446.0
+offset_bottom = 551.0
+scale = Vector2(2.34689, 2.47522)
+text = "Start"
+script = ExtResource("3_jix8l")
+
+[node name="Quit" type="Button" parent="."]
+offset_left = 632.0
+offset_top = 504.0
+offset_right = 702.0
+offset_bottom = 552.0
+scale = Vector2(2.34689, 2.47522)
+text = "Quit"
+script = ExtResource("1_fu7sn")
+
+[connection signal="pressed" from="Start" to="Start" method="_on_pressed"]
+[connection signal="pressed" from="Quit" to="Quit" method="_on_pressed"]

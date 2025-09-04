@@ -1,0 +1,231 @@
+[gd_scene load_steps=20 format=3 uid="uid://1j0pqerflbt8"]
+
+[ext_resource type="Script" uid="uid://blp2pf5ae41x" path="res://game.gd" id="1_80nbo"]
+[ext_resource type="Script" uid="uid://blsgpgslvuo2q" path="res://save.gd" id="3_eow3j"]
+[ext_resource type="Script" uid="uid://cecgs1hrc10q6" path="res://load.gd" id="3_ryrav"]
+[ext_resource type="Script" uid="uid://b2hwuwl3e3vab" path="res://auto.gd" id="4_fc0e3"]
+[ext_resource type="Script" uid="uid://drflp1j4qxu34" path="res://skip.gd" id="5_7jktm"]
+[ext_resource type="Script" uid="uid://6njs6qty0d2k" path="res://q_load.gd" id="5_eow3j"]
+[ext_resource type="Script" uid="uid://clv7fe6xb0gfp" path="res://q_save.gd" id="6_j5wjh"]
+[ext_resource type="Script" uid="uid://dy4w22o05u5wx" path="res://save_ui.gd" id="8_j5wjh"]
+[ext_resource type="Script" uid="uid://dqpgfwfncxjc4" path="res://save_uiq_save.gd" id="9_hve3p"]
+[ext_resource type="Script" uid="uid://c2glngreaghg0" path="res://close.gd" id="9_lc2xo"]
+[ext_resource type="Script" uid="uid://ivkx1txcb5pv" path="res://save_1.gd" id="9_vef74"]
+[ext_resource type="Script" uid="uid://bh4u2g55xtrk" path="res://save_2.gd" id="11_mfdv2"]
+[ext_resource type="Script" uid="uid://26wc4r5oook1" path="res://save_3.gd" id="12_iotsf"]
+[ext_resource type="Script" uid="uid://bmp08ie8vgqv0" path="res://load_ui.gd" id="14_boyg6"]
+[ext_resource type="Script" uid="uid://c3uej8wyty05t" path="res://close_2.gd" id="15_e36ub"]
+[ext_resource type="Script" uid="uid://bmre7eqjrisrb" path="res://load_uiq_save.gd" id="16_hb5m1"]
+[ext_resource type="Script" uid="uid://c0631bpquhlrb" path="res://load_1.gd" id="17_x5p1p"]
+[ext_resource type="Script" uid="uid://dbkfqhydplknp" path="res://load_2.gd" id="18_qhcbd"]
+[ext_resource type="Script" uid="uid://bfwkx8w11ttke" path="res://load_3.gd" id="19_f1jbl"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_80nbo")
+
+[node name="UI" type="CanvasLayer" parent="."]
+layer = 2
+
+[node name="Auto" type="Button" parent="UI"]
+offset_left = 272.0
+offset_top = 8.0
+offset_right = 317.0
+offset_bottom = 39.0
+text = "Auto"
+script = ExtResource("4_fc0e3")
+metadata/_edit_use_anchors_ = true
+metadata/_edit_group_ = true
+
+[node name="Save" type="Button" parent="UI"]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 52.0
+offset_bottom = 39.0
+text = "Save"
+script = ExtResource("3_eow3j")
+metadata/_edit_use_anchors_ = true
+metadata/_edit_group_ = true
+
+[node name="Load" type="Button" parent="UI"]
+offset_left = 64.0
+offset_top = 8.0
+offset_right = 110.0
+offset_bottom = 39.0
+text = "Load"
+script = ExtResource("3_ryrav")
+metadata/_edit_use_anchors_ = true
+metadata/_edit_group_ = true
+
+[node name="QLoad" type="Button" parent="UI"]
+offset_left = 194.0
+offset_top = 8.0
+offset_right = 261.0
+offset_bottom = 39.0
+text = "Q. Load"
+script = ExtResource("5_eow3j")
+metadata/_edit_use_anchors_ = true
+metadata/_edit_group_ = true
+
+[node name="QSave" type="Button" parent="UI"]
+offset_left = 120.0
+offset_top = 8.0
+offset_right = 186.0
+offset_bottom = 39.0
+text = "Q. Save"
+script = ExtResource("6_j5wjh")
+metadata/_edit_use_anchors_ = true
+metadata/_edit_group_ = true
+
+[node name="Skip" type="Button" parent="UI"]
+offset_left = 328.0
+offset_top = 8.0
+offset_right = 369.0
+offset_bottom = 39.0
+text = "Skip"
+script = ExtResource("5_7jktm")
+metadata/_edit_use_anchors_ = true
+metadata/_edit_group_ = true
+
+[node name="SaveUI" type="CanvasLayer" parent="."]
+layer = 3
+visible = false
+script = ExtResource("8_j5wjh")
+
+[node name="Background" type="ColorRect" parent="SaveUI"]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(28.7525, 16.1557)
+color = Color(0.259294, 0.259294, 0.259294, 1)
+
+[node name="Close" type="Button" parent="SaveUI"]
+offset_left = 1080.0
+offset_top = 16.0
+offset_right = 1130.0
+offset_bottom = 47.0
+text = "Close"
+script = ExtResource("9_lc2xo")
+
+[node name="SaveUIQSave" type="Button" parent="SaveUI"]
+offset_left = 64.0
+offset_top = 64.0
+offset_right = 296.0
+offset_bottom = 168.0
+scale = Vector2(1.923, 1.83591)
+text = "Q. Save"
+expand_icon = true
+script = ExtResource("9_hve3p")
+
+[node name="Save1" type="Button" parent="SaveUI"]
+offset_left = 576.0
+offset_top = 64.0
+offset_right = 808.0
+offset_bottom = 168.0
+scale = Vector2(1.91761, 1.84548)
+text = "Save 1"
+expand_icon = true
+script = ExtResource("9_vef74")
+
+[node name="Save2" type="Button" parent="SaveUI"]
+offset_left = 64.0
+offset_top = 320.0
+offset_right = 296.0
+offset_bottom = 424.0
+scale = Vector2(1.92612, 1.83518)
+text = "Save 2"
+expand_icon = true
+script = ExtResource("11_mfdv2")
+
+[node name="Save3" type="Button" parent="SaveUI"]
+offset_left = 576.0
+offset_top = 320.0
+offset_right = 808.0
+offset_bottom = 424.0
+scale = Vector2(1.94438, 1.85258)
+text = "Save 3"
+expand_icon = true
+script = ExtResource("12_iotsf")
+
+[node name="LoadUI" type="CanvasLayer" parent="."]
+layer = 3
+visible = false
+script = ExtResource("14_boyg6")
+
+[node name="Background" type="ColorRect" parent="LoadUI"]
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(28.7525, 16.1557)
+color = Color(0.259294, 0.259294, 0.259294, 1)
+
+[node name="Close2" type="Button" parent="LoadUI"]
+offset_left = 1080.0
+offset_top = 16.0
+offset_right = 1130.0
+offset_bottom = 47.0
+text = "Close"
+script = ExtResource("15_e36ub")
+
+[node name="LoadUIQSave" type="Button" parent="LoadUI"]
+offset_left = 64.0
+offset_top = 64.0
+offset_right = 296.0
+offset_bottom = 168.0
+scale = Vector2(1.923, 1.83591)
+text = "Q. Load"
+expand_icon = true
+script = ExtResource("16_hb5m1")
+
+[node name="Load1" type="Button" parent="LoadUI"]
+offset_left = 576.0
+offset_top = 64.0
+offset_right = 808.0
+offset_bottom = 168.0
+scale = Vector2(1.91761, 1.84548)
+text = "Load 1"
+expand_icon = true
+script = ExtResource("17_x5p1p")
+
+[node name="Load2" type="Button" parent="LoadUI"]
+offset_left = 64.0
+offset_top = 320.0
+offset_right = 296.0
+offset_bottom = 424.0
+scale = Vector2(1.92612, 1.83518)
+text = "Load 2"
+expand_icon = true
+script = ExtResource("18_qhcbd")
+
+[node name="Load3" type="Button" parent="LoadUI"]
+offset_left = 576.0
+offset_top = 320.0
+offset_right = 808.0
+offset_bottom = 424.0
+scale = Vector2(1.94438, 1.85258)
+text = "Load 3"
+expand_icon = true
+script = ExtResource("19_f1jbl")
+
+[connection signal="pressed" from="UI/Auto" to="UI/Auto" method="_on_pressed"]
+[connection signal="pressed" from="UI/Save" to="SaveUI" method="_on_save_pressed"]
+[connection signal="pressed" from="UI/Save" to="SaveUI/SaveUIQSave" method="_on_save_pressed"]
+[connection signal="pressed" from="UI/Save" to="SaveUI/Save1" method="_on_save_pressed"]
+[connection signal="pressed" from="UI/Save" to="SaveUI/Save2" method="_on_save_pressed"]
+[connection signal="pressed" from="UI/Save" to="SaveUI/Save3" method="_on_save_pressed"]
+[connection signal="pressed" from="UI/Load" to="LoadUI" method="_on_load_pressed"]
+[connection signal="pressed" from="UI/Load" to="LoadUI/LoadUIQSave" method="_on_load_pressed"]
+[connection signal="pressed" from="UI/Load" to="LoadUI/Load1" method="_on_load_pressed"]
+[connection signal="pressed" from="UI/Load" to="LoadUI/Load2" method="_on_load_pressed"]
+[connection signal="pressed" from="UI/Load" to="LoadUI/Load3" method="_on_load_pressed"]
+[connection signal="pressed" from="UI/QLoad" to="UI/QLoad" method="_on_pressed"]
+[connection signal="pressed" from="UI/QSave" to="UI/QSave" method="_on_pressed"]
+[connection signal="pressed" from="UI/Skip" to="UI/Skip" method="_on_pressed"]
+[connection signal="pressed" from="SaveUI/Close" to="SaveUI" method="_on_close_pressed"]
+[connection signal="pressed" from="SaveUI/SaveUIQSave" to="SaveUI" method="_on_save_uiq_save_pressed"]
+[connection signal="pressed" from="SaveUI/Save1" to="SaveUI" method="_on_save_1_pressed"]
+[connection signal="pressed" from="SaveUI/Save2" to="SaveUI" method="_on_save_2_pressed"]
+[connection signal="pressed" from="SaveUI/Save3" to="SaveUI" method="_on_save_3_pressed"]
+[connection signal="pressed" from="LoadUI/Close2" to="LoadUI" method="_on_close_2_pressed"]
+[connection signal="pressed" from="LoadUI/LoadUIQSave" to="LoadUI" method="_on_load_uiq_save_pressed"]
+[connection signal="pressed" from="LoadUI/LoadUIQSave" to="LoadUI/LoadUIQSave" method="_on_pressed"]
+[connection signal="pressed" from="LoadUI/Load1" to="LoadUI" method="_on_load_1_pressed"]
+[connection signal="pressed" from="LoadUI/Load2" to="LoadUI" method="_on_load_2_pressed"]
+[connection signal="pressed" from="LoadUI/Load3" to="LoadUI" method="_on_load_3_pressed"]
